@@ -1,6 +1,4 @@
 using System;
-using System.ComponentModel;
-using System.Drawing;
 using System.Windows.Forms;
 
 namespace PenKeyLauncher
@@ -10,9 +8,6 @@ namespace PenKeyLauncher
         public YukleniyorForm()
         {
             InitializeComponent();
-
-            
-            logo.Image = (Image)new ComponentResourceManager(typeof(Form1)).GetObject("pankey_logo.Image");
         }
 
         private void YukleniyorForm_Load(object sender, EventArgs e)

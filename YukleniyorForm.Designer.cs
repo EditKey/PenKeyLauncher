@@ -23,27 +23,18 @@ namespace PenKeyLauncher
             this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
             this.SuspendLayout();
-            // 
-            // cubuk
-            // 
             this.cubuk.BorderRadius = 7;
             this.cubuk.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.cubuk.Location = new System.Drawing.Point(412, 440);
             this.cubuk.Name = "cubuk";
-            this.cubuk.ProgressColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
-            this.cubuk.ProgressColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
+            this.cubuk.ProgressColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
+            this.cubuk.ProgressColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
             this.cubuk.Size = new System.Drawing.Size(300, 14);
             this.cubuk.TabIndex = 1;
             this.cubuk.Text = "cubuk";
             this.cubuk.TextRenderingHint = System.Drawing.Text.TextRenderingHint.SystemDefault;
-            // 
-            // zamanlayici
-            // 
             this.zamanlayici.Interval = 30;
             this.zamanlayici.Tick += new System.EventHandler(this.zamanlayici_Tick);
-            // 
-            // logo
-            // 
             this.logo.BackColor = System.Drawing.Color.Transparent;
             this.logo.ErrorImage = global::PenKeyLauncher.Properties.Resources.PenKeyLogo;
             this.logo.Image = global::PenKeyLauncher.Properties.Resources.PenKeyLogo;
@@ -54,11 +45,7 @@ namespace PenKeyLauncher
             this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.logo.TabIndex = 0;
             this.logo.TabStop = false;
-            // 
-            // YukleniyorForm
-            // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(242)))), ((int)(((byte)(253)))));
             this.ClientSize = new System.Drawing.Size(1124, 625);
             this.Controls.Add(this.logo);
