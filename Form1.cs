@@ -55,5 +55,10 @@ namespace PenKeyLauncher
         {
 
         }
+
+        private void oyun_yuklenme_ValueChanged_1(object sender, EventArgs e)
+        {
+
+        }
     }
 }
