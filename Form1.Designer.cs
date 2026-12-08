@@ -253,16 +253,6 @@
             this.surum_secici.Font = new System.Drawing.Font("Segoe UI", 12F);
             this.surum_secici.ForeColor = System.Drawing.Color.White;
             this.surum_secici.ItemHeight = 39;
-            this.surum_secici.Items.AddRange(new object[] {
-            "Minecraft 26.4",
-            "Minecraft 1.21.11",
-            "Minecraft 1.20.6",
-            "Minecraft 1.19.4",
-            "Minecraft 1.18.2",
-            "Minecraft 1.17.1",
-            "Minecraft 1.16.4",
-            "Minecraft 1.12.2",
-            "Minecraft 1.8.9"});
             this.surum_secici.ItemsAppearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(53)))), ((int)(((byte)(140)))));
             this.surum_secici.ItemsAppearance.ForeColor = System.Drawing.Color.White;
             this.surum_secici.ItemsAppearance.SelectedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
