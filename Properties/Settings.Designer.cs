@@ -26,5 +26,50 @@ namespace PenKeyLauncher.Properties
                 return defaultInstance;
             }
         }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("4")]
+        public int Ram
+        {
+            get
+            {
+                return ((int)(this["Ram"]));
+            }
+            set
+            {
+                this["Ram"] = value;
+            }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("PenKey")]
+        public string KullaniciAdi
+        {
+            get
+            {
+                return ((string)(this["KullaniciAdi"]));
+            }
+            set
+            {
+                this["KullaniciAdi"] = value;
+            }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string VarsayilanSurum
+        {
+            get
+            {
+                return ((string)(this["VarsayilanSurum"]));
+            }
+            set
+            {
+                this["VarsayilanSurum"] = value;
+            }
+        }
     }
 }
