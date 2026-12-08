@@ -154,13 +154,13 @@
             this.oyun_yuklenme.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(210)))), ((int)(((byte)(222)))));
             this.oyun_yuklenme.Font = new System.Drawing.Font("Segoe UI", 12F);
             this.oyun_yuklenme.ForeColor = System.Drawing.Color.White;
-            this.oyun_yuklenme.Location = new System.Drawing.Point(1246, 818);
+            this.oyun_yuklenme.Location = new System.Drawing.Point(1237, 818);
             this.oyun_yuklenme.Minimum = 0;
             this.oyun_yuklenme.Name = "oyun_yuklenme";
             this.oyun_yuklenme.ProgressColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
             this.oyun_yuklenme.ProgressColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
             this.oyun_yuklenme.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
-            this.oyun_yuklenme.Size = new System.Drawing.Size(114, 114);
+            this.oyun_yuklenme.Size = new System.Drawing.Size(123, 123);
             this.oyun_yuklenme.TabIndex = 7;
             this.oyun_yuklenme.Text = "guna2CircleProgressBar1";
             this.oyun_yuklenme.ValueChanged += new System.EventHandler(this.oyun_yuklenme_ValueChanged_1);
