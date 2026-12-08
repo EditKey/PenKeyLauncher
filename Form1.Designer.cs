@@ -39,7 +39,13 @@
             this.uyg_kucultbutton = new Guna.UI2.WinForms.Guna2CircleButton();
             this.guna2DragControl1 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.guna2DragControl2 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
+            this.pankey_logo = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.guna2DragControl3 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
+            this.anasayfa_button = new Guna.UI2.WinForms.Guna2Button();
+            this.ayarlar_button = new Guna.UI2.WinForms.Guna2Button();
+            this.yan_panel.SuspendLayout();
             this.ana_panel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pankey_logo)).BeginInit();
             this.SuspendLayout();
             // 
             // arkaplanopaklikguna
@@ -57,6 +63,8 @@
             // 
             this.yan_panel.BackColor = System.Drawing.Color.Transparent;
             this.yan_panel.BorderRadius = 35;
+            this.yan_panel.Controls.Add(this.ayarlar_button);
+            this.yan_panel.Controls.Add(this.anasayfa_button);
             this.yan_panel.CustomizableEdges.BottomLeft = false;
             this.yan_panel.CustomizableEdges.TopLeft = false;
             this.yan_panel.Dock = System.Windows.Forms.DockStyle.Left;
@@ -73,6 +81,7 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.ana_panel.BackColor = System.Drawing.Color.Transparent;
+            this.ana_panel.Controls.Add(this.pankey_logo);
             this.ana_panel.Controls.Add(this.oyun_yuklenme);
             this.ana_panel.Controls.Add(this.oyun_giris_button);
             this.ana_panel.Location = new System.Drawing.Point(314, 0);
@@ -165,6 +174,68 @@
             this.guna2DragControl2.TargetControl = this.yan_panel;
             this.guna2DragControl2.TransparentWhileDrag = false;
             // 
+            // pankey_logo
+            // 
+            this.pankey_logo.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.pankey_logo.FillColor = System.Drawing.Color.Transparent;
+            this.pankey_logo.Image = ((System.Drawing.Image)(resources.GetObject("pankey_logo.Image")));
+            this.pankey_logo.ImageRotate = 0F;
+            this.pankey_logo.Location = new System.Drawing.Point(496, 110);
+            this.pankey_logo.Name = "pankey_logo";
+            this.pankey_logo.Size = new System.Drawing.Size(380, 380);
+            this.pankey_logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pankey_logo.TabIndex = 9;
+            this.pankey_logo.TabStop = false;
+            this.pankey_logo.UseTransparentBackground = true;
+            // 
+            // guna2DragControl3
+            // 
+            this.guna2DragControl3.DockIndicatorTransparencyValue = 0.6D;
+            this.guna2DragControl3.TargetControl = this.pankey_logo;
+            this.guna2DragControl3.TransparentWhileDrag = false;
+            // 
+            // anasayfa_button
+            // 
+            this.anasayfa_button.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.anasayfa_button.BorderRadius = 15;
+            this.anasayfa_button.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.anasayfa_button.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.anasayfa_button.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.anasayfa_button.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.anasayfa_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.anasayfa_button.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
+            this.anasayfa_button.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.anasayfa_button.ForeColor = System.Drawing.Color.White;
+            this.anasayfa_button.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(119)))), ((int)(((byte)(230)))));
+            this.anasayfa_button.HoverState.ForeColor = System.Drawing.Color.White;
+            this.anasayfa_button.Location = new System.Drawing.Point(20, 140);
+            this.anasayfa_button.Name = "anasayfa_button";
+            this.anasayfa_button.Size = new System.Drawing.Size(274, 65);
+            this.anasayfa_button.TabIndex = 1;
+            this.anasayfa_button.Text = "Ana Sayfa";
+            this.anasayfa_button.UseTransparentBackground = true;
+            // 
+            // ayarlar_button
+            // 
+            this.ayarlar_button.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.ayarlar_button.BorderRadius = 15;
+            this.ayarlar_button.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.ayarlar_button.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.ayarlar_button.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.ayarlar_button.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.ayarlar_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.ayarlar_button.FillColor = System.Drawing.Color.Transparent;
+            this.ayarlar_button.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.ayarlar_button.ForeColor = System.Drawing.Color.White;
+            this.ayarlar_button.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(53)))), ((int)(((byte)(140)))));
+            this.ayarlar_button.HoverState.ForeColor = System.Drawing.Color.White;
+            this.ayarlar_button.Location = new System.Drawing.Point(20, 220);
+            this.ayarlar_button.Name = "ayarlar_button";
+            this.ayarlar_button.Size = new System.Drawing.Size(274, 65);
+            this.ayarlar_button.TabIndex = 3;
+            this.ayarlar_button.Text = "Ayarlar";
+            this.ayarlar_button.UseTransparentBackground = true;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
@@ -180,7 +251,9 @@
             this.Name = "Form1";
             this.Text = "PenKey Launcher";
             this.Load += new System.EventHandler(this.Form1_Load);
+            this.yan_panel.ResumeLayout(false);
             this.ana_panel.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pankey_logo)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -196,6 +269,10 @@
         private Guna.UI2.WinForms.Guna2CircleButton uyg_kapatbutton;
         private Guna.UI2.WinForms.Guna2DragControl guna2DragControl1;
         private Guna.UI2.WinForms.Guna2DragControl guna2DragControl2;
+        private Guna.UI2.WinForms.Guna2PictureBox pankey_logo;
+        private Guna.UI2.WinForms.Guna2DragControl guna2DragControl3;
+        private Guna.UI2.WinForms.Guna2Button anasayfa_button;
+        private Guna.UI2.WinForms.Guna2Button ayarlar_button;
     }
 }
 
