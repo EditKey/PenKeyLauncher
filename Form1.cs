@@ -45,5 +45,15 @@ namespace PenKeyLauncher
         {
             this.WindowState = FormWindowState.Minimized;
         }
+
+        private void oyun_giris_button_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void oyun_yuklenme_ValueChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -33,6 +33,9 @@
             this.arkaplanopaklikguna = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.uyg_kapatbutton = new Guna.UI2.WinForms.Guna2CircleButton();
             this.uyg_kucultbutton = new Guna.UI2.WinForms.Guna2CircleButton();
+            this.oyun_yuklenme = new Guna.UI2.WinForms.Guna2CircleProgressBar();
+            this.oyun_giris_button = new Guna.UI2.WinForms.Guna2ImageButton();
+            this.yan_panel = new Guna.UI2.WinForms.Guna2Panel();
             this.SuspendLayout();
             // 
             // arkaplanopaklikguna
@@ -84,12 +87,57 @@
             this.uyg_kucultbutton.Text = "-";
             this.uyg_kucultbutton.Click += new System.EventHandler(this.uyg_kucultbutton_Click);
             // 
+            // oyun_yuklenme
+            // 
+            this.oyun_yuklenme.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
+            this.oyun_yuklenme.FillColor = System.Drawing.Color.White;
+            this.oyun_yuklenme.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.oyun_yuklenme.ForeColor = System.Drawing.Color.White;
+            this.oyun_yuklenme.Location = new System.Drawing.Point(720, 704);
+            this.oyun_yuklenme.Minimum = 0;
+            this.oyun_yuklenme.Name = "oyun_yuklenme";
+            this.oyun_yuklenme.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
+            this.oyun_yuklenme.Size = new System.Drawing.Size(232, 232);
+            this.oyun_yuklenme.TabIndex = 4;
+            this.oyun_yuklenme.Text = "guna2CircleProgressBar1";
+            this.oyun_yuklenme.ValueChanged += new System.EventHandler(this.oyun_yuklenme_ValueChanged);
+            // 
+            // oyun_giris_button
+            // 
+            this.oyun_giris_button.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
+            this.oyun_giris_button.CheckedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.oyun_giris_button.HoverState.ImageSize = new System.Drawing.Size(64, 64);
+            this.oyun_giris_button.Image = ((System.Drawing.Image)(resources.GetObject("oyun_giris_button.Image")));
+            this.oyun_giris_button.ImageOffset = new System.Drawing.Point(0, 0);
+            this.oyun_giris_button.ImageRotate = 0F;
+            this.oyun_giris_button.ImageSize = new System.Drawing.Size(570, 180);
+            this.oyun_giris_button.Location = new System.Drawing.Point(672, 585);
+            this.oyun_giris_button.Name = "oyun_giris_button";
+            this.oyun_giris_button.PressedState.ImageSize = new System.Drawing.Size(64, 64);
+            this.oyun_giris_button.Size = new System.Drawing.Size(327, 104);
+            this.oyun_giris_button.TabIndex = 5;
+            this.oyun_giris_button.Click += new System.EventHandler(this.oyun_giris_button_Click);
+            // 
+            // yan_panel
+            // 
+            this.yan_panel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(46)))), ((int)(((byte)(64)))));
+            this.yan_panel.BorderRadius = 20;
+            this.yan_panel.CustomizableEdges.BottomLeft = false;
+            this.yan_panel.CustomizableEdges.TopLeft = false;
+            this.yan_panel.Location = new System.Drawing.Point(-1, -2);
+            this.yan_panel.Name = "yan_panel";
+            this.yan_panel.Size = new System.Drawing.Size(314, 965);
+            this.yan_panel.TabIndex = 6;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(1686, 962);
+            this.Controls.Add(this.yan_panel);
+            this.Controls.Add(this.oyun_giris_button);
+            this.Controls.Add(this.oyun_yuklenme);
             this.Controls.Add(this.uyg_kucultbutton);
             this.Controls.Add(this.uyg_kapatbutton);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
@@ -106,6 +154,9 @@
         private Guna.UI2.WinForms.Guna2BorderlessForm arkaplanopaklikguna;
         private Guna.UI2.WinForms.Guna2CircleButton uyg_kapatbutton;
         private Guna.UI2.WinForms.Guna2CircleButton uyg_kucultbutton;
+        private Guna.UI2.WinForms.Guna2CircleProgressBar oyun_yuklenme;
+        private Guna.UI2.WinForms.Guna2ImageButton oyun_giris_button;
+        private Guna.UI2.WinForms.Guna2Panel yan_panel;
     }
 }
 
