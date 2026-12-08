@@ -120,18 +120,19 @@
             // 
             // ana_panel
             // 
-            this.ana_panel.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
-            | System.Windows.Forms.AnchorStyles.Left)
+            this.ana_panel.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.ana_panel.BackColor = System.Drawing.Color.Transparent;
             this.ana_panel.Controls.Add(this.surum_secici);
             this.ana_panel.Controls.Add(this.pankey_logo);
             this.ana_panel.Controls.Add(this.oyun_yuklenme);
             this.ana_panel.Controls.Add(this.oyun_giris_button);
+            this.ana_panel.ForeColor = System.Drawing.SystemColors.ControlText;
             this.ana_panel.Location = new System.Drawing.Point(209, 0);
             this.ana_panel.Name = "ana_panel";
             this.ana_panel.Size = new System.Drawing.Size(915, 625);
-            this.ana_panel.TabIndex = 7;
+            this.ana_panel.TabIndex = 1;
             // 
             // surum_secici
             // 
@@ -155,7 +156,7 @@
             this.surum_secici.Location = new System.Drawing.Point(508, 458);
             this.surum_secici.Name = "surum_secici";
             this.surum_secici.Size = new System.Drawing.Size(314, 45);
-            this.surum_secici.TabIndex = 11;
+            this.surum_secici.TabIndex = 0;
             this.surum_secici.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // pankey_logo
@@ -265,7 +266,7 @@
             // Form1
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(236)))), ((int)(((byte)(241)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(242)))), ((int)(((byte)(253)))));
             this.ClientSize = new System.Drawing.Size(1124, 625);
             this.Controls.Add(this.uyg_kucultbutton);
             this.Controls.Add(this.uyg_kapatbutton);

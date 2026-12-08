@@ -16,6 +16,10 @@ namespace PenKeyLauncher
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            using (var yukleniyor = new YukleniyorForm())
+            {
+                yukleniyor.ShowDialog();
+            }
             Application.Run(new Form1());
         }
     }
