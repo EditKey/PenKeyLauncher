@@ -113,12 +113,14 @@
             this.surum_secici.BorderRadius = 20;
             this.surum_secici.Cursor = System.Windows.Forms.Cursors.Hand;
             this.surum_secici.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.surum_secici.DropDownHeight = 234;
             this.surum_secici.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.surum_secici.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.surum_secici.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
             this.surum_secici.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
             this.surum_secici.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.surum_secici.ForeColor = System.Drawing.Color.White;
+            this.surum_secici.IntegralHeight = false;
             this.surum_secici.ItemHeight = 39;
             this.surum_secici.ItemsAppearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.surum_secici.ItemsAppearance.ForeColor = System.Drawing.Color.White;
