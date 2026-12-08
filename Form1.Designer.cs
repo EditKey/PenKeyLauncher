@@ -107,12 +107,13 @@
             this.oyun_giris_button.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.oyun_giris_button.BackColor = System.Drawing.Color.Transparent;
             this.oyun_giris_button.CheckedState.ImageSize = new System.Drawing.Size(492, 156);
+            this.oyun_giris_button.Cursor = System.Windows.Forms.Cursors.Hand;
             this.oyun_giris_button.HoverState.ImageSize = new System.Drawing.Size(492, 156);
             this.oyun_giris_button.Image = ((System.Drawing.Image)(resources.GetObject("oyun_giris_button.Image")));
             this.oyun_giris_button.ImageOffset = new System.Drawing.Point(0, 0);
             this.oyun_giris_button.ImageRotate = 0F;
             this.oyun_giris_button.ImageSize = new System.Drawing.Size(492, 156);
-            this.oyun_giris_button.Location = new System.Drawing.Point(672, 585);
+            this.oyun_giris_button.Location = new System.Drawing.Point(672, 518);
             this.oyun_giris_button.Name = "oyun_giris_button";
             this.oyun_giris_button.PressedState.ImageSize = new System.Drawing.Size(492, 156);
             this.oyun_giris_button.Size = new System.Drawing.Size(328, 104);
