@@ -35,6 +35,7 @@
             this.ayarlar_button = new Guna.UI2.WinForms.Guna2Button();
             this.anasayfa_button = new Guna.UI2.WinForms.Guna2Button();
             this.ana_panel = new Guna.UI2.WinForms.Guna2Panel();
+            this.surum_secici = new Guna.UI2.WinForms.Guna2ComboBox();
             this.pankey_logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.oyun_yuklenme = new Guna.UI2.WinForms.Guna2CircleProgressBar();
             this.oyun_giris_button = new Guna.UI2.WinForms.Guna2ImageButton();
@@ -43,7 +44,6 @@
             this.guna2DragControl1 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.guna2DragControl2 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.guna2DragControl3 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
-            this.surum_secici = new Guna.UI2.WinForms.Guna2ComboBox();
             this.yan_panel.SuspendLayout();
             this.ana_panel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pankey_logo)).BeginInit();
@@ -133,6 +133,31 @@
             this.ana_panel.Size = new System.Drawing.Size(1372, 962);
             this.ana_panel.TabIndex = 7;
             // 
+            // surum_secici
+            // 
+            this.surum_secici.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.surum_secici.BackColor = System.Drawing.Color.Transparent;
+            this.surum_secici.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(191)))), ((int)(((byte)(255)))));
+            this.surum_secici.BorderRadius = 20;
+            this.surum_secici.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.surum_secici.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.surum_secici.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.surum_secici.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(53)))), ((int)(((byte)(140)))));
+            this.surum_secici.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.surum_secici.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.surum_secici.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.surum_secici.ForeColor = System.Drawing.Color.White;
+            this.surum_secici.ItemHeight = 39;
+            this.surum_secici.ItemsAppearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(53)))), ((int)(((byte)(140)))));
+            this.surum_secici.ItemsAppearance.ForeColor = System.Drawing.Color.White;
+            this.surum_secici.ItemsAppearance.SelectedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
+            this.surum_secici.ItemsAppearance.SelectedForeColor = System.Drawing.Color.White;
+            this.surum_secici.Location = new System.Drawing.Point(762, 776);
+            this.surum_secici.Name = "surum_secici";
+            this.surum_secici.Size = new System.Drawing.Size(469, 45);
+            this.surum_secici.TabIndex = 11;
+            this.surum_secici.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
             // pankey_logo
             // 
             this.pankey_logo.Anchor = System.Windows.Forms.AnchorStyles.Top;
@@ -176,11 +201,12 @@
             this.oyun_giris_button.ImageOffset = new System.Drawing.Point(0, 0);
             this.oyun_giris_button.ImageRotate = 0F;
             this.oyun_giris_button.ImageSize = new System.Drawing.Size(492, 156);
-            this.oyun_giris_button.Location = new System.Drawing.Point(762, 827);
+            this.oyun_giris_button.Location = new System.Drawing.Point(747, 827);
             this.oyun_giris_button.Name = "oyun_giris_button";
             this.oyun_giris_button.PressedState.ImageSize = new System.Drawing.Size(492, 156);
             this.oyun_giris_button.Size = new System.Drawing.Size(469, 105);
             this.oyun_giris_button.TabIndex = 6;
+            this.oyun_giris_button.UseTransparentBackground = true;
             // 
             // uyg_kapatbutton
             // 
@@ -237,31 +263,6 @@
             this.guna2DragControl3.DockIndicatorTransparencyValue = 0.6D;
             this.guna2DragControl3.TargetControl = this.pankey_logo;
             this.guna2DragControl3.TransparentWhileDrag = false;
-            // 
-            // surum_secici
-            // 
-            this.surum_secici.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.surum_secici.BackColor = System.Drawing.Color.Transparent;
-            this.surum_secici.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(112)))), ((int)(((byte)(191)))), ((int)(((byte)(255)))));
-            this.surum_secici.BorderRadius = 20;
-            this.surum_secici.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.surum_secici.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.surum_secici.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.surum_secici.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(53)))), ((int)(((byte)(140)))));
-            this.surum_secici.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.surum_secici.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.surum_secici.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.surum_secici.ForeColor = System.Drawing.Color.White;
-            this.surum_secici.ItemHeight = 39;
-            this.surum_secici.ItemsAppearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(53)))), ((int)(((byte)(140)))));
-            this.surum_secici.ItemsAppearance.ForeColor = System.Drawing.Color.White;
-            this.surum_secici.ItemsAppearance.SelectedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
-            this.surum_secici.ItemsAppearance.SelectedForeColor = System.Drawing.Color.White;
-            this.surum_secici.Location = new System.Drawing.Point(762, 776);
-            this.surum_secici.Name = "surum_secici";
-            this.surum_secici.Size = new System.Drawing.Size(469, 45);
-            this.surum_secici.TabIndex = 11;
-            this.surum_secici.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // Form1
             // 
