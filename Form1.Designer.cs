@@ -31,11 +31,15 @@
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.arkaplanopaklikguna = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
+            this.yan_panel = new Guna.UI2.WinForms.Guna2Panel();
+            this.ana_panel = new Guna.UI2.WinForms.Guna2Panel();
+            this.oyun_giris_button = new Guna.UI2.WinForms.Guna2ImageButton();
+            this.oyun_yuklenme = new Guna.UI2.WinForms.Guna2CircleProgressBar();
             this.uyg_kapatbutton = new Guna.UI2.WinForms.Guna2CircleButton();
             this.uyg_kucultbutton = new Guna.UI2.WinForms.Guna2CircleButton();
-            this.oyun_yuklenme = new Guna.UI2.WinForms.Guna2CircleProgressBar();
-            this.oyun_giris_button = new Guna.UI2.WinForms.Guna2ImageButton();
-            this.yan_panel = new Guna.UI2.WinForms.Guna2Panel();
+            this.guna2DragControl1 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
+            this.guna2DragControl2 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
+            this.ana_panel.SuspendLayout();
             this.SuspendLayout();
             // 
             // arkaplanopaklikguna
@@ -48,6 +52,65 @@
             this.arkaplanopaklikguna.DragStartTransparencyValue = 1D;
             this.arkaplanopaklikguna.ResizeForm = false;
             this.arkaplanopaklikguna.TransparentWhileDrag = true;
+            // 
+            // yan_panel
+            // 
+            this.yan_panel.BackColor = System.Drawing.Color.Transparent;
+            this.yan_panel.BorderRadius = 35;
+            this.yan_panel.CustomizableEdges.BottomLeft = false;
+            this.yan_panel.CustomizableEdges.TopLeft = false;
+            this.yan_panel.Dock = System.Windows.Forms.DockStyle.Left;
+            this.yan_panel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(42)))), ((int)(((byte)(112)))));
+            this.yan_panel.Location = new System.Drawing.Point(0, 0);
+            this.yan_panel.Name = "yan_panel";
+            this.yan_panel.Size = new System.Drawing.Size(314, 962);
+            this.yan_panel.TabIndex = 6;
+            this.yan_panel.UseTransparentBackground = true;
+            // 
+            // ana_panel
+            // 
+            this.ana_panel.BackColor = System.Drawing.Color.Transparent;
+            this.ana_panel.Controls.Add(this.oyun_yuklenme);
+            this.ana_panel.Controls.Add(this.oyun_giris_button);
+            this.ana_panel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ana_panel.Location = new System.Drawing.Point(0, 0);
+            this.ana_panel.Name = "ana_panel";
+            this.ana_panel.Size = new System.Drawing.Size(1686, 962);
+            this.ana_panel.TabIndex = 7;
+            // 
+            // oyun_giris_button
+            // 
+            this.oyun_giris_button.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
+            this.oyun_giris_button.BackColor = System.Drawing.Color.Transparent;
+            this.oyun_giris_button.CheckedState.ImageSize = new System.Drawing.Size(492, 156);
+            this.oyun_giris_button.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.oyun_giris_button.HoverState.ImageSize = new System.Drawing.Size(492, 156);
+            this.oyun_giris_button.Image = ((System.Drawing.Image)(resources.GetObject("oyun_giris_button.Image")));
+            this.oyun_giris_button.ImageOffset = new System.Drawing.Point(0, 0);
+            this.oyun_giris_button.ImageRotate = 0F;
+            this.oyun_giris_button.ImageSize = new System.Drawing.Size(492, 156);
+            this.oyun_giris_button.Location = new System.Drawing.Point(1055, 827);
+            this.oyun_giris_button.Name = "oyun_giris_button";
+            this.oyun_giris_button.PressedState.ImageSize = new System.Drawing.Size(492, 156);
+            this.oyun_giris_button.Size = new System.Drawing.Size(469, 105);
+            this.oyun_giris_button.TabIndex = 6;
+            // 
+            // oyun_yuklenme
+            // 
+            this.oyun_yuklenme.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
+            this.oyun_yuklenme.BackColor = System.Drawing.Color.Transparent;
+            this.oyun_yuklenme.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(200)))), ((int)(((byte)(210)))), ((int)(((byte)(222)))));
+            this.oyun_yuklenme.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.oyun_yuklenme.ForeColor = System.Drawing.Color.White;
+            this.oyun_yuklenme.Location = new System.Drawing.Point(1530, 818);
+            this.oyun_yuklenme.Minimum = 0;
+            this.oyun_yuklenme.Name = "oyun_yuklenme";
+            this.oyun_yuklenme.ProgressColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
+            this.oyun_yuklenme.ProgressColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
+            this.oyun_yuklenme.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
+            this.oyun_yuklenme.Size = new System.Drawing.Size(132, 132);
+            this.oyun_yuklenme.TabIndex = 7;
+            this.oyun_yuklenme.Text = "guna2CircleProgressBar1";
             // 
             // uyg_kapatbutton
             // 
@@ -87,68 +150,34 @@
             this.uyg_kucultbutton.Text = "-";
             this.uyg_kucultbutton.Click += new System.EventHandler(this.uyg_kucultbutton_Click);
             // 
-            // oyun_yuklenme
+            // guna2DragControl1
             // 
-            this.oyun_yuklenme.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
-            this.oyun_yuklenme.FillColor = System.Drawing.Color.White;
-            this.oyun_yuklenme.Font = new System.Drawing.Font("Segoe UI", 12F);
-            this.oyun_yuklenme.ForeColor = System.Drawing.Color.White;
-            this.oyun_yuklenme.Location = new System.Drawing.Point(720, 704);
-            this.oyun_yuklenme.Minimum = 0;
-            this.oyun_yuklenme.Name = "oyun_yuklenme";
-            this.oyun_yuklenme.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
-            this.oyun_yuklenme.Size = new System.Drawing.Size(232, 232);
-            this.oyun_yuklenme.TabIndex = 4;
-            this.oyun_yuklenme.Text = "guna2CircleProgressBar1";
-            this.oyun_yuklenme.ValueChanged += new System.EventHandler(this.oyun_yuklenme_ValueChanged);
+            this.guna2DragControl1.DockIndicatorTransparencyValue = 0.6D;
+            this.guna2DragControl1.TargetControl = this.ana_panel;
+            this.guna2DragControl1.TransparentWhileDrag = false;
             // 
-            // oyun_giris_button
+            // guna2DragControl2
             // 
-            this.oyun_giris_button.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
-            this.oyun_giris_button.BackColor = System.Drawing.Color.Transparent;
-            this.oyun_giris_button.CheckedState.ImageSize = new System.Drawing.Size(492, 156);
-            this.oyun_giris_button.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.oyun_giris_button.HoverState.ImageSize = new System.Drawing.Size(492, 156);
-            this.oyun_giris_button.Image = ((System.Drawing.Image)(resources.GetObject("oyun_giris_button.Image")));
-            this.oyun_giris_button.ImageOffset = new System.Drawing.Point(0, 0);
-            this.oyun_giris_button.ImageRotate = 0F;
-            this.oyun_giris_button.ImageSize = new System.Drawing.Size(492, 156);
-            this.oyun_giris_button.Location = new System.Drawing.Point(672, 518);
-            this.oyun_giris_button.Name = "oyun_giris_button";
-            this.oyun_giris_button.PressedState.ImageSize = new System.Drawing.Size(492, 156);
-            this.oyun_giris_button.Size = new System.Drawing.Size(328, 104);
-            this.oyun_giris_button.TabIndex = 5;
-            this.oyun_giris_button.Click += new System.EventHandler(this.oyun_giris_button_Click);
-            // 
-            // yan_panel
-            // 
-            this.yan_panel.BackColor = System.Drawing.Color.Transparent;
-            this.yan_panel.BorderRadius = 35;
-            this.yan_panel.CustomizableEdges.BottomLeft = false;
-            this.yan_panel.CustomizableEdges.TopLeft = false;
-            this.yan_panel.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(46)))), ((int)(((byte)(64)))));
-            this.yan_panel.Location = new System.Drawing.Point(-1, -2);
-            this.yan_panel.Name = "yan_panel";
-            this.yan_panel.Size = new System.Drawing.Size(314, 965);
-            this.yan_panel.TabIndex = 6;
-            this.yan_panel.UseTransparentBackground = true;
+            this.guna2DragControl2.DockIndicatorTransparencyValue = 0.6D;
+            this.guna2DragControl2.TargetControl = this.yan_panel;
+            this.guna2DragControl2.TransparentWhileDrag = false;
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(236)))), ((int)(((byte)(241)))));
             this.ClientSize = new System.Drawing.Size(1686, 962);
-            this.Controls.Add(this.yan_panel);
-            this.Controls.Add(this.oyun_giris_button);
-            this.Controls.Add(this.oyun_yuklenme);
             this.Controls.Add(this.uyg_kucultbutton);
             this.Controls.Add(this.uyg_kapatbutton);
+            this.Controls.Add(this.yan_panel);
+            this.Controls.Add(this.ana_panel);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "Form1";
             this.Text = "PenKey Launcher";
             this.Load += new System.EventHandler(this.Form1_Load);
+            this.ana_panel.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -156,11 +185,14 @@
         #endregion
 
         private Guna.UI2.WinForms.Guna2BorderlessForm arkaplanopaklikguna;
-        private Guna.UI2.WinForms.Guna2CircleButton uyg_kapatbutton;
-        private Guna.UI2.WinForms.Guna2CircleButton uyg_kucultbutton;
+        private Guna.UI2.WinForms.Guna2Panel yan_panel;
+        private Guna.UI2.WinForms.Guna2Panel ana_panel;
         private Guna.UI2.WinForms.Guna2CircleProgressBar oyun_yuklenme;
         private Guna.UI2.WinForms.Guna2ImageButton oyun_giris_button;
-        private Guna.UI2.WinForms.Guna2Panel yan_panel;
+        private Guna.UI2.WinForms.Guna2CircleButton uyg_kucultbutton;
+        private Guna.UI2.WinForms.Guna2CircleButton uyg_kapatbutton;
+        private Guna.UI2.WinForms.Guna2DragControl guna2DragControl1;
+        private Guna.UI2.WinForms.Guna2DragControl guna2DragControl2;
     }
 }
 
