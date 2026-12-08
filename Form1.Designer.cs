@@ -263,6 +263,10 @@
             "Minecraft 1.16.4",
             "Minecraft 1.12.2",
             "Minecraft 1.8.9"});
+            this.surum_secici.ItemsAppearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(53)))), ((int)(((byte)(140)))));
+            this.surum_secici.ItemsAppearance.ForeColor = System.Drawing.Color.White;
+            this.surum_secici.ItemsAppearance.SelectedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(139)))), ((int)(((byte)(255)))));
+            this.surum_secici.ItemsAppearance.SelectedForeColor = System.Drawing.Color.White;
             this.surum_secici.Location = new System.Drawing.Point(762, 776);
             this.surum_secici.Name = "surum_secici";
             this.surum_secici.Size = new System.Drawing.Size(469, 45);
