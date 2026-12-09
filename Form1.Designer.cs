@@ -80,7 +80,8 @@
             // 
             // hesap_button
             // 
-            this.hesap_button.BorderRadius = 16;
+            this.hesap_button.BorderColor = System.Drawing.Color.Transparent;
+            this.hesap_button.BorderRadius = 15;
             this.hesap_button.Cursor = System.Windows.Forms.Cursors.Hand;
             this.hesap_button.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.hesap_button.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
