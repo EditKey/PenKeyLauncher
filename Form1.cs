@@ -13,16 +13,26 @@ using System.Text.RegularExpressions;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Net.Http;
+using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
 
 namespace PenKeyLauncher
 {
     public partial class Form1 : Form
     {
+//supabase anahtar kısmı 
+        private const string supabaseAdresi = "https://vcjkftdivrirtoppbcry.supabase.co";
+        private const string supabaseAnahtari = "sb_publishable_532fZCVpsW62TOnfHsTAqg_U32AFW_C";
+        private readonly HttpClient baglanti = new HttpClient();
+        private string erisimAnahtari;
+        private bool kayitEkrani;
         private readonly MinecraftPath oyunYolu = new MinecraftPath(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), ".penkey"));
 
         public Form1()
         {
             InitializeComponent();
+            baglanti.DefaultRequestHeaders.Add("apikey", supabaseAnahtari);
         }
 
         private async void Form1_Load(object sender, EventArgs e)
@@ -193,12 +203,137 @@ namespace PenKeyLauncher
             ayarlar_button.FillColor = Color.Transparent;
         }
 
+        private async void Giris_yapma_button_Click(object sender, EventArgs e)
+        {
+            if (kayitEkrani)
+            {
+                KayitEkraniniGoster(false);
+                return;
+            }
+            if (erisimAnahtari == null)
+            {
+                await HesapIslemi(false);
+                return;
+            }
+
+            try
+            {
+                var istek = new HttpRequestMessage(HttpMethod.Post, supabaseAdresi + "/auth/v1/logout");
+                istek.Headers.Add("Authorization", "Bearer " + erisimAnahtari);
+                var cevap = await baglanti.SendAsync(istek);
+                if (!cevap.IsSuccessStatusCode)
+                {
+                    MessageBox.Show("Çıkış yapılamadı.");
+                    return;
+                }
+                erisimAnahtari = null;
+                Kullanici_textbox.Clear();
+                HesapEkraniniGuncelle(false);
+            }
+            catch
+            {
+                MessageBox.Show("İnternet bağlantınızı kontrol edin.");
+            }
+        }
+
+        private async void Kayit_olma_button_Click(object sender, EventArgs e)
+        {
+            if (!kayitEkrani)
+            {
+                KayitEkraniniGoster(true);
+                return;
+            }
+            await HesapIslemi(true);
+        }
+
+      private void KayitEkraniniGoster(bool goster)
+        {
+            kayitEkrani = goster;
+            oyun_adi_etiket.Visible = goster;
+            oyun_adi_textbox.Visible = goster;
+            Giris_yapma_button.Text = goster ? "Girişe Dön" : "Giriş Yap";
+        }
+
+        private async Task HesapIslemi(bool kayit)
+        {
+            string eposta = Kullanici_textbox.Text.Trim();
+            string sifre = Sifre_textbox.Text;
+            string oyunAdi = oyun_adi_textbox.Text.Trim();
+            if (kayit && !Regex.IsMatch(oyunAdi, "^[A-Za-z0-9_]{3,16}$"))
+            {
+                MessageBox.Show("Oyun adı 3-16 karakter olmalı; harf, rakam veya alt çizgi kullanın.");
+                return;
+            }
+            string adres = supabaseAdresi + (kayit ? "/auth/v1/signup" : "/auth/v1/token?grant_type=password");
+
+            try
+            {
+                string json = JsonConvert.SerializeObject(new { email = eposta, password = sifre, data = new { oyun_adi = oyunAdi } });
+                var veri = new StringContent(json, Encoding.UTF8, "application/json");
+                var cevap = await baglanti.PostAsync(adres, veri);
+                string cevapMetni = await cevap.Content.ReadAsStringAsync();
+
+                if (!cevap.IsSuccessStatusCode)
+                {
+                    var hata = JObject.Parse(cevapMetni);
+                    string kod = (string)hata["error_code"] ?? (string)hata["code"];
+                    if (kod == "email_address_not_authorized")
+                        MessageBox.Show("Supabase yalnızca proje ekibindeki adreslere doğrulama e-postası gönderebiliyor. Diğer adresler için özel SMTP kurulmalı.");
+                    else if (kod == "email_not_confirmed")
+                        MessageBox.Show("Giriş yapmadan önce e-posta adresinizi doğrulayın.");
+                    else if (kod == "invalid_credentials")
+                        MessageBox.Show("Hesap bulunamadı veya şifre yanlış. Önce kayıt olduğunuzdan emin olun.");
+                    else
+                        MessageBox.Show((string)hata["msg"] ?? (string)hata["message"] ?? (string)hata["error_description"] ?? "İşlem başarısız.");
+                    return;
+                }
+
+                var sonuc = JObject.Parse(cevapMetni);
+                erisimAnahtari = (string)sonuc["access_token"];
+                if (string.IsNullOrEmpty(erisimAnahtari))
+                {
+                    erisimAnahtari = null;
+                    MessageBox.Show(kayit ? "Kayıt yapıldı, ancak oturum açılamadı. Supabase ayarlarını kontrol edin." : "Giriş yapılamadı.");
+                    return;
+                }
+                string kayitliOyunAdi = (string)sonuc["user"]?["user_metadata"]?["oyun_adi"];
+                if (!string.IsNullOrEmpty(kayitliOyunAdi))
+                {
+                    Properties.Settings.Default.KullaniciAdi = kayitliOyunAdi;
+                    Properties.Settings.Default.Save();
+                    kullanici_kutusu.Text = kayitliOyunAdi;
+                }
+                Sifre_textbox.Clear();
+                KayitEkraniniGoster(false);
+                HesapEkraniniGuncelle(true);
+            }
+            catch
+            {
+                MessageBox.Show("Bağlantı kurulamadı. İnternetinizi kontrol edin.");
+            }
+        }
+
+        private void HesapEkraniniGuncelle(bool girisYapildi)
+        {
+            kullanici_adi_label.Text = girisYapildi ? "Hesabınız" : "E-posta";
+            Kullanici_textbox.ReadOnly = girisYapildi;
+            Kullanici_sifre.Visible = !girisYapildi;
+            Sifre_textbox.Visible = !girisYapildi;
+            Kayit_olma_button.Visible = !girisYapildi;
+            Giris_yapma_button.Text = girisYapildi ? "Çıkış Yap" : "Giriş Yap";
+        }
+
         private void label2_Click(object sender, EventArgs e)
         {
 
         }
 
         private void Kullanici_sifre_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void oyun_adi_textbox_TextChanged(object sender, EventArgs e)
         {
 
         }
