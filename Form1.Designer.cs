@@ -89,9 +89,9 @@
             this.hesap_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.hesap_button.Font = new System.Drawing.Font("Segoe UI", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
             this.hesap_button.ForeColor = System.Drawing.Color.White;
-            this.hesap_button.Location = new System.Drawing.Point(15, 545);
+            this.hesap_button.Location = new System.Drawing.Point(15, 504);
             this.hesap_button.Name = "hesap_button";
-            this.hesap_button.Size = new System.Drawing.Size(180, 45);
+            this.hesap_button.Size = new System.Drawing.Size(180, 86);
             this.hesap_button.TabIndex = 11;
             this.hesap_button.Text = "Giriş Yap";
             // 
