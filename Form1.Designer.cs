@@ -508,7 +508,7 @@
             this.Kullanici_textbox.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
             this.Kullanici_textbox.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.Kullanici_textbox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            this.Kullanici_textbox.Location = new System.Drawing.Point(289, 240);
+            this.Kullanici_textbox.Location = new System.Drawing.Point(289, 242);
             this.Kullanici_textbox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Kullanici_textbox.MaxLength = 16;
             this.Kullanici_textbox.Name = "Kullanici_textbox";
@@ -524,7 +524,7 @@
             this.Kullanici_sifre.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(242)))), ((int)(((byte)(253)))));
             this.Kullanici_sifre.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
             this.Kullanici_sifre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            this.Kullanici_sifre.Location = new System.Drawing.Point(426, 301);
+            this.Kullanici_sifre.Location = new System.Drawing.Point(426, 304);
             this.Kullanici_sifre.Name = "Kullanici_sifre";
             this.Kullanici_sifre.Size = new System.Drawing.Size(51, 25);
             this.Kullanici_sifre.TabIndex = 5;
@@ -541,7 +541,7 @@
             this.Sifre_textbox.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
             this.Sifre_textbox.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
             this.Sifre_textbox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            this.Sifre_textbox.Location = new System.Drawing.Point(289, 340);
+            this.Sifre_textbox.Location = new System.Drawing.Point(289, 346);
             this.Sifre_textbox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Sifre_textbox.MaxLength = 16;
             this.Sifre_textbox.Name = "Sifre_textbox";
@@ -562,7 +562,7 @@
             this.Giris_yapma_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.Giris_yapma_button.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
             this.Giris_yapma_button.ForeColor = System.Drawing.Color.White;
-            this.Giris_yapma_button.Location = new System.Drawing.Point(375, 409);
+            this.Giris_yapma_button.Location = new System.Drawing.Point(375, 408);
             this.Giris_yapma_button.Name = "Giris_yapma_button";
             this.Giris_yapma_button.Size = new System.Drawing.Size(150, 45);
             this.Giris_yapma_button.TabIndex = 7;
@@ -579,7 +579,7 @@
             this.Kayit_olma_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.Kayit_olma_button.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
             this.Kayit_olma_button.ForeColor = System.Drawing.Color.White;
-            this.Kayit_olma_button.Location = new System.Drawing.Point(375, 472);
+            this.Kayit_olma_button.Location = new System.Drawing.Point(375, 470);
             this.Kayit_olma_button.Name = "Kayit_olma_button";
             this.Kayit_olma_button.Size = new System.Drawing.Size(150, 45);
             this.Kayit_olma_button.TabIndex = 8;
