@@ -21,6 +21,7 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.arkaplanopaklikguna = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.yan_panel = new Guna.UI2.WinForms.Guna2Panel();
+            this.hesap_button = new Guna.UI2.WinForms.Guna2Button();
             this.pankey_logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.ayarlar_button = new Guna.UI2.WinForms.Guna2Button();
             this.anasayfa_button = new Guna.UI2.WinForms.Guna2Button();
@@ -63,6 +64,7 @@
             // 
             this.yan_panel.BackColor = System.Drawing.Color.Transparent;
             this.yan_panel.BorderRadius = 35;
+            this.yan_panel.Controls.Add(this.hesap_button);
             this.yan_panel.Controls.Add(this.pankey_logo);
             this.yan_panel.Controls.Add(this.ayarlar_button);
             this.yan_panel.Controls.Add(this.anasayfa_button);
@@ -75,6 +77,22 @@
             this.yan_panel.Size = new System.Drawing.Size(209, 625);
             this.yan_panel.TabIndex = 6;
             this.yan_panel.UseTransparentBackground = true;
+            // 
+            // hesap_button
+            // 
+            this.hesap_button.BorderRadius = 16;
+            this.hesap_button.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.hesap_button.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.hesap_button.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.hesap_button.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.hesap_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.hesap_button.Font = new System.Drawing.Font("Segoe UI", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.hesap_button.ForeColor = System.Drawing.Color.White;
+            this.hesap_button.Location = new System.Drawing.Point(15, 545);
+            this.hesap_button.Name = "hesap_button";
+            this.hesap_button.Size = new System.Drawing.Size(180, 45);
+            this.hesap_button.TabIndex = 11;
+            this.hesap_button.Text = "Giriş Yap";
             // 
             // pankey_logo
             // 
@@ -122,7 +140,7 @@
             this.anasayfa_button.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.anasayfa_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
             this.anasayfa_button.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
-            this.anasayfa_button.Font = new System.Drawing.Font("Segoe UI", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel, ((byte)(162)));
+            this.anasayfa_button.Font = new System.Drawing.Font("Segoe UI", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
             this.anasayfa_button.ForeColor = System.Drawing.Color.White;
             this.anasayfa_button.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(136)))), ((int)(((byte)(229)))));
             this.anasayfa_button.HoverState.ForeColor = System.Drawing.Color.White;
@@ -296,7 +314,7 @@
             this.ayarlar_baslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.ayarlar_baslik.Location = new System.Drawing.Point(60, 50);
             this.ayarlar_baslik.Name = "ayarlar_baslik";
-            this.ayarlar_baslik.Size = new System.Drawing.Size(127, 41);
+            this.ayarlar_baslik.Size = new System.Drawing.Size(135, 46);
             this.ayarlar_baslik.TabIndex = 0;
             this.ayarlar_baslik.Text = "Ayarlar";
             // 
@@ -308,7 +326,7 @@
             this.ram_etiket.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.ram_etiket.Location = new System.Drawing.Point(60, 140);
             this.ram_etiket.Name = "ram_etiket";
-            this.ram_etiket.Size = new System.Drawing.Size(50, 21);
+            this.ram_etiket.Size = new System.Drawing.Size(54, 25);
             this.ram_etiket.TabIndex = 1;
             this.ram_etiket.Text = "RAM";
             // 
@@ -354,7 +372,7 @@
             this.kullanici_etiket.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.kullanici_etiket.Location = new System.Drawing.Point(60, 240);
             this.kullanici_etiket.Name = "kullanici_etiket";
-            this.kullanici_etiket.Size = new System.Drawing.Size(109, 21);
+            this.kullanici_etiket.Size = new System.Drawing.Size(119, 25);
             this.kullanici_etiket.TabIndex = 2;
             this.kullanici_etiket.Text = "Kullanıcı Adı";
             // 
@@ -386,7 +404,7 @@
             this.surum_etiket.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.surum_etiket.Location = new System.Drawing.Point(60, 340);
             this.surum_etiket.Name = "surum_etiket";
-            this.surum_etiket.Size = new System.Drawing.Size(153, 21);
+            this.surum_etiket.Size = new System.Drawing.Size(159, 25);
             this.surum_etiket.TabIndex = 3;
             this.surum_etiket.Text = "Varsayılan Sürüm";
             // 
@@ -483,5 +501,6 @@
         private System.Windows.Forms.Label surum_etiket;
         private Guna.UI2.WinForms.Guna2ComboBox varsayilan_secici;
         private Guna.UI2.WinForms.Guna2Button kaydet_button;
+        private Guna.UI2.WinForms.Guna2Button hesap_button;
     }
 }
