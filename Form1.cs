@@ -70,11 +70,13 @@ namespace PenKeyLauncher
 
         private void anasayfa_button_Click(object sender, EventArgs e)
         {
+            giris_kayit_panel.Visible = false;
             SayfaSec(false);
         }
 
         private void ayarlar_button_Click(object sender, EventArgs e)
         {
+            giris_kayit_panel.Visible = false;
             SayfaSec(true);
         }
 
@@ -180,6 +182,23 @@ namespace PenKeyLauncher
         }
 
         private void varsayilan_secici_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void hesap_button_Click(object sender, EventArgs e)
+        {
+            giris_kayit_panel.Visible = true;
+            anasayfa_button.FillColor = Color.Transparent;
+            ayarlar_button.FillColor = Color.Transparent;
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Kullanici_sifre_Click(object sender, EventArgs e)
         {
 
         }

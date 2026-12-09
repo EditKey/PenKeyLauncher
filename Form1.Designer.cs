@@ -43,10 +43,19 @@
             this.surum_etiket = new System.Windows.Forms.Label();
             this.varsayilan_secici = new Guna.UI2.WinForms.Guna2ComboBox();
             this.kaydet_button = new Guna.UI2.WinForms.Guna2Button();
+            this.guna2BorderlessForm1 = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
+            this.giris_kayit_panel = new Guna.UI2.WinForms.Guna2Panel();
+            this.kullanici_adi_label = new System.Windows.Forms.Label();
+            this.Kullanici_textbox = new Guna.UI2.WinForms.Guna2TextBox();
+            this.Kullanici_sifre = new System.Windows.Forms.Label();
+            this.Sifre_textbox = new Guna.UI2.WinForms.Guna2TextBox();
+            this.Giris_yapma_button = new Guna.UI2.WinForms.Guna2Button();
+            this.Kayit_olma_button = new Guna.UI2.WinForms.Guna2Button();
             this.yan_panel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pankey_logo)).BeginInit();
             this.ana_panel.SuspendLayout();
             this.ayarlar_panel.SuspendLayout();
+            this.giris_kayit_panel.SuspendLayout();
             this.SuspendLayout();
             // 
             // arkaplanopaklikguna
@@ -93,7 +102,8 @@
             this.hesap_button.Name = "hesap_button";
             this.hesap_button.Size = new System.Drawing.Size(180, 45);
             this.hesap_button.TabIndex = 11;
-            this.hesap_button.Text = "Giriş Yap";
+            this.hesap_button.Text = "Hesap";
+            this.hesap_button.Click += new System.EventHandler(this.hesap_button_Click);
             // 
             // pankey_logo
             // 
@@ -452,6 +462,129 @@
             this.kaydet_button.Text = "Kaydet";
             this.kaydet_button.Click += new System.EventHandler(this.kaydet_button_Click);
             // 
+            // guna2BorderlessForm1
+            // 
+            this.guna2BorderlessForm1.ContainerControl = this;
+            this.guna2BorderlessForm1.DockIndicatorTransparencyValue = 0.6D;
+            this.guna2BorderlessForm1.TransparentWhileDrag = true;
+            // 
+            // giris_kayit_panel
+            // 
+            this.giris_kayit_panel.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.giris_kayit_panel.Controls.Add(this.Kayit_olma_button);
+            this.giris_kayit_panel.Controls.Add(this.Giris_yapma_button);
+            this.giris_kayit_panel.Controls.Add(this.Sifre_textbox);
+            this.giris_kayit_panel.Controls.Add(this.Kullanici_sifre);
+            this.giris_kayit_panel.Controls.Add(this.Kullanici_textbox);
+            this.giris_kayit_panel.Controls.Add(this.kullanici_adi_label);
+            this.giris_kayit_panel.Location = new System.Drawing.Point(209, 0);
+            this.giris_kayit_panel.Name = "giris_kayit_panel";
+            this.giris_kayit_panel.Size = new System.Drawing.Size(915, 625);
+            this.giris_kayit_panel.TabIndex = 4;
+            this.giris_kayit_panel.Visible = false;
+            // 
+            // kullanici_adi_label
+            // 
+            this.kullanici_adi_label.AutoSize = true;
+            this.kullanici_adi_label.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(242)))), ((int)(((byte)(253)))));
+            this.kullanici_adi_label.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.kullanici_adi_label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.kullanici_adi_label.Location = new System.Drawing.Point(387, 200);
+            this.kullanici_adi_label.Name = "kullanici_adi_label";
+            this.kullanici_adi_label.Size = new System.Drawing.Size(119, 25);
+            this.kullanici_adi_label.TabIndex = 3;
+            this.kullanici_adi_label.Text = "Kullanıcı Adı";
+            this.kullanici_adi_label.Click += new System.EventHandler(this.label2_Click);
+            // 
+            // Kullanici_textbox
+            // 
+            this.Kullanici_textbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(144)))), ((int)(((byte)(202)))), ((int)(((byte)(249)))));
+            this.Kullanici_textbox.BorderRadius = 20;
+            this.Kullanici_textbox.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.Kullanici_textbox.DefaultText = "";
+            this.Kullanici_textbox.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.Kullanici_textbox.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
+            this.Kullanici_textbox.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.Kullanici_textbox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.Kullanici_textbox.Location = new System.Drawing.Point(289, 240);
+            this.Kullanici_textbox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Kullanici_textbox.MaxLength = 16;
+            this.Kullanici_textbox.Name = "Kullanici_textbox";
+            this.Kullanici_textbox.PlaceholderText = "Kullanıcı Adınızı Giriniz";
+            this.Kullanici_textbox.SelectedText = "";
+            this.Kullanici_textbox.Size = new System.Drawing.Size(320, 45);
+            this.Kullanici_textbox.TabIndex = 4;
+            this.Kullanici_textbox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // Kullanici_sifre
+            // 
+            this.Kullanici_sifre.AutoSize = true;
+            this.Kullanici_sifre.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(227)))), ((int)(((byte)(242)))), ((int)(((byte)(253)))));
+            this.Kullanici_sifre.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel);
+            this.Kullanici_sifre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.Kullanici_sifre.Location = new System.Drawing.Point(426, 301);
+            this.Kullanici_sifre.Name = "Kullanici_sifre";
+            this.Kullanici_sifre.Size = new System.Drawing.Size(51, 25);
+            this.Kullanici_sifre.TabIndex = 5;
+            this.Kullanici_sifre.Text = "Şifre";
+            this.Kullanici_sifre.Click += new System.EventHandler(this.Kullanici_sifre_Click);
+            // 
+            // Sifre_textbox
+            // 
+            this.Sifre_textbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(144)))), ((int)(((byte)(202)))), ((int)(((byte)(249)))));
+            this.Sifre_textbox.BorderRadius = 20;
+            this.Sifre_textbox.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.Sifre_textbox.DefaultText = "";
+            this.Sifre_textbox.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.Sifre_textbox.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
+            this.Sifre_textbox.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.Sifre_textbox.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.Sifre_textbox.Location = new System.Drawing.Point(289, 340);
+            this.Sifre_textbox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Sifre_textbox.MaxLength = 16;
+            this.Sifre_textbox.Name = "Sifre_textbox";
+            this.Sifre_textbox.PlaceholderText = "Şifrenizi Giriniz";
+            this.Sifre_textbox.SelectedText = "";
+            this.Sifre_textbox.Size = new System.Drawing.Size(320, 45);
+            this.Sifre_textbox.TabIndex = 6;
+            this.Sifre_textbox.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // Giris_yapma_button
+            // 
+            this.Giris_yapma_button.BorderColor = System.Drawing.Color.Transparent;
+            this.Giris_yapma_button.BorderRadius = 15;
+            this.Giris_yapma_button.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.Giris_yapma_button.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.Giris_yapma_button.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.Giris_yapma_button.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.Giris_yapma_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.Giris_yapma_button.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.Giris_yapma_button.ForeColor = System.Drawing.Color.White;
+            this.Giris_yapma_button.Location = new System.Drawing.Point(375, 409);
+            this.Giris_yapma_button.Name = "Giris_yapma_button";
+            this.Giris_yapma_button.Size = new System.Drawing.Size(150, 45);
+            this.Giris_yapma_button.TabIndex = 7;
+            this.Giris_yapma_button.Text = "Giriş Yap";
+            // 
+            // Kayit_olma_button
+            // 
+            this.Kayit_olma_button.BorderColor = System.Drawing.Color.Transparent;
+            this.Kayit_olma_button.BorderRadius = 15;
+            this.Kayit_olma_button.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.Kayit_olma_button.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.Kayit_olma_button.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.Kayit_olma_button.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.Kayit_olma_button.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.Kayit_olma_button.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.Kayit_olma_button.ForeColor = System.Drawing.Color.White;
+            this.Kayit_olma_button.Location = new System.Drawing.Point(375, 472);
+            this.Kayit_olma_button.Name = "Kayit_olma_button";
+            this.Kayit_olma_button.Size = new System.Drawing.Size(150, 45);
+            this.Kayit_olma_button.TabIndex = 8;
+            this.Kayit_olma_button.Text = "Kayıt Ol";
+            // 
             // Form1
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -459,6 +592,7 @@
             this.ClientSize = new System.Drawing.Size(1124, 625);
             this.Controls.Add(this.uyg_kucultbutton);
             this.Controls.Add(this.uyg_kapatbutton);
+            this.Controls.Add(this.giris_kayit_panel);
             this.Controls.Add(this.yan_panel);
             this.Controls.Add(this.ayarlar_panel);
             this.Controls.Add(this.ana_panel);
@@ -473,6 +607,8 @@
             this.ana_panel.ResumeLayout(false);
             this.ayarlar_panel.ResumeLayout(false);
             this.ayarlar_panel.PerformLayout();
+            this.giris_kayit_panel.ResumeLayout(false);
+            this.giris_kayit_panel.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -503,5 +639,13 @@
         private Guna.UI2.WinForms.Guna2ComboBox varsayilan_secici;
         private Guna.UI2.WinForms.Guna2Button kaydet_button;
         private Guna.UI2.WinForms.Guna2Button hesap_button;
+        private Guna.UI2.WinForms.Guna2Panel giris_kayit_panel;
+        private Guna.UI2.WinForms.Guna2BorderlessForm guna2BorderlessForm1;
+        private Guna.UI2.WinForms.Guna2TextBox Kullanici_textbox;
+        private System.Windows.Forms.Label kullanici_adi_label;
+        private Guna.UI2.WinForms.Guna2TextBox Sifre_textbox;
+        private System.Windows.Forms.Label Kullanici_sifre;
+        private Guna.UI2.WinForms.Guna2Button Giris_yapma_button;
+        private Guna.UI2.WinForms.Guna2Button Kayit_olma_button;
     }
 }
