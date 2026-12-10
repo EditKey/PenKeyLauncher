@@ -48,12 +48,13 @@
             this.Kullanici_sifre = new System.Windows.Forms.Label();
             this.Kullanici_textbox = new Guna.UI2.WinForms.Guna2TextBox();
             this.kullanici_adi_label = new System.Windows.Forms.Label();
+            this.guna2DragControl4 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.pankey_logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.ana_panel = new Guna.UI2.WinForms.Guna2Panel();
             this.surum_secici = new Guna.UI2.WinForms.Guna2ComboBox();
             this.oyun_yuklenme = new Guna.UI2.WinForms.Guna2CircleProgressBar();
             this.oyun_giris_button = new Guna.UI2.WinForms.Guna2ImageButton();
-            this.guna2DragControl4 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
+            this.hosgeldin_label = new System.Windows.Forms.Label();
             this.yan_panel.SuspendLayout();
             this.ayarlar_panel.SuspendLayout();
             this.giris_kayit_panel.SuspendLayout();
@@ -76,6 +77,7 @@
             // 
             this.yan_panel.BackColor = System.Drawing.Color.Transparent;
             this.yan_panel.BorderRadius = 35;
+            this.yan_panel.Controls.Add(this.hosgeldin_label);
             this.yan_panel.Controls.Add(this.hesap_button);
             this.yan_panel.Controls.Add(this.pankey_logo);
             this.yan_panel.Controls.Add(this.ayarlar_button);
@@ -536,6 +538,12 @@
             this.kullanici_adi_label.Text = "E-posta";
             this.kullanici_adi_label.Click += new System.EventHandler(this.label2_Click);
             // 
+            // guna2DragControl4
+            // 
+            this.guna2DragControl4.DockIndicatorTransparencyValue = 0.6D;
+            this.guna2DragControl4.TargetControl = this.ana_panel;
+            this.guna2DragControl4.UseTransparentDrag = true;
+            // 
             // pankey_logo
             // 
             this.pankey_logo.Anchor = System.Windows.Forms.AnchorStyles.Top;
@@ -556,7 +564,6 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.ana_panel.BackColor = System.Drawing.Color.Transparent;
-            this.ana_panel.BackgroundImage = global::PenKeyLauncher.Properties.Resources.MainArkaplan;
             this.ana_panel.Controls.Add(this.surum_secici);
             this.ana_panel.Controls.Add(this.oyun_yuklenme);
             this.ana_panel.Controls.Add(this.oyun_giris_button);
@@ -630,11 +637,18 @@
             this.oyun_giris_button.UseTransparentBackground = true;
             this.oyun_giris_button.Click += new System.EventHandler(this.oyun_giris_button_Click);
             // 
-            // guna2DragControl4
+            // hosgeldin_label
             // 
-            this.guna2DragControl4.DockIndicatorTransparencyValue = 0.6D;
-            this.guna2DragControl4.TargetControl = this.ana_panel;
-            this.guna2DragControl4.UseTransparentDrag = true;
+            this.hosgeldin_label.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.hosgeldin_label.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.hosgeldin_label.ForeColor = System.Drawing.Color.White;
+            this.hosgeldin_label.Location = new System.Drawing.Point(15, 486);
+            this.hosgeldin_label.Name = "hosgeldin_label";
+            this.hosgeldin_label.Size = new System.Drawing.Size(180, 45);
+            this.hosgeldin_label.TabIndex = 12;
+            this.hosgeldin_label.Text = "Hoş Geldin, Oyuncu";
+            this.hosgeldin_label.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.hosgeldin_label.Visible = false;
             // 
             // Form1
             // 
@@ -701,5 +715,6 @@
         private Guna.UI2.WinForms.Guna2Button Giris_yapma_button;
         private Guna.UI2.WinForms.Guna2Button Kayit_olma_button;
         private Guna.UI2.WinForms.Guna2DragControl guna2DragControl4;
+        private System.Windows.Forms.Label hosgeldin_label;
     }
 }

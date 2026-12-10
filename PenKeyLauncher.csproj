@@ -122,6 +122,11 @@
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
     <Compile Include="YukleniyorForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -134,14 +139,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
     <EmbeddedResource Include="YukleniyorForm.resx">
       <DependentUpon>YukleniyorForm.cs</DependentUpon>
     </EmbeddedResource>
@@ -162,9 +162,6 @@
   <ItemGroup>
     <Content Include="PenKeyLogo.ico" />
     <None Include="Resources\MainArkaplan.jpg" />
-    <None Include="Resources\Arkaplan.jpg" />
-    <None Include="Resources\xddddddddd.jpg" />
-    <None Include="Resources\3402458baa557f1a25f7752c49f2b728.jpg" />
     <None Include="Resources\PenKeyLogo.png" />
     <None Include="Resources\Mavi Oyna Butonu Piktogramı.png" />
   </ItemGroup>

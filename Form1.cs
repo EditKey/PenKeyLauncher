@@ -305,7 +305,7 @@ namespace PenKeyLauncher
                 }
                 Sifre_textbox.Clear();
                 KayitEkraniniGoster(false);
-                HesapEkraniniGuncelle(true);
+                HesapEkraniniGuncelle(true, kayitliOyunAdi);
             }
             catch
             {
@@ -313,7 +313,7 @@ namespace PenKeyLauncher
             }
         }
 
-        private void HesapEkraniniGuncelle(bool girisYapildi)
+        private void HesapEkraniniGuncelle(bool girisYapildi, string kullaniciAdi = null )
         {
             kullanici_adi_label.Text = girisYapildi ? "Hesabınız" : "E-posta";
             Kullanici_textbox.ReadOnly = girisYapildi;
@@ -321,6 +321,9 @@ namespace PenKeyLauncher
             Sifre_textbox.Visible = !girisYapildi;
             Kayit_olma_button.Visible = !girisYapildi;
             Giris_yapma_button.Text = girisYapildi ? "Çıkış Yap" : "Giriş Yap";
+
+            hosgeldin_label.Text = girisYapildi ? $"Hoş geldin, {kullaniciAdi}" : "Giriş yapın veya kayıt olun.";
+            hosgeldin_label.Visible = girisYapildi;
         }
 
         private void label2_Click(object sender, EventArgs e)
