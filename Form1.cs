@@ -32,6 +32,7 @@ namespace PenKeyLauncher
         public Form1()
         {
             InitializeComponent();
+            SayfaSec(false);
             baglanti.DefaultRequestHeaders.Add("apikey", supabaseAnahtari);
         }
 
@@ -73,6 +74,20 @@ namespace PenKeyLauncher
 
         private void SayfaSec(bool ayarlarAcik)
         {
+            if(string.IsNullOrEmpty(erisimAnahtari))
+            {
+                giris_kayit_panel.Visible = true;
+                ana_panel.Visible = false;
+                ayarlar_panel.Visible = false;
+                anasayfa_button.FillColor = Color.Transparent;
+                ayarlar_button.FillColor = Color.Transparent;
+                return;
+            }
+
+            giris_kayit_panel.Visible = false;
+            ana_panel.Visible = !ayarlarAcik;
+
+
             ayarlar_panel.Visible = ayarlarAcik;
             anasayfa_button.FillColor = ayarlarAcik ? Color.Transparent : Color.FromArgb(33, 150, 243);
             ayarlar_button.FillColor = ayarlarAcik ? Color.FromArgb(33, 150, 243) : Color.Transparent;
@@ -145,6 +160,11 @@ namespace PenKeyLauncher
 
         private async void oyun_giris_button_Click(object sender, EventArgs e)
         {
+            if(string.IsNullOrEmpty(erisimAnahtari))
+            {
+                SayfaSec(false);
+                return;
+            }
             var ayarlar = Properties.Settings.Default;
             KontrolleriKilitle(true);
 

@@ -48,13 +48,13 @@
             this.Kullanici_sifre = new System.Windows.Forms.Label();
             this.Kullanici_textbox = new Guna.UI2.WinForms.Guna2TextBox();
             this.kullanici_adi_label = new System.Windows.Forms.Label();
-            this.guna2DragControl4 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.pankey_logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.ana_panel = new Guna.UI2.WinForms.Guna2Panel();
             this.surum_secici = new Guna.UI2.WinForms.Guna2ComboBox();
             this.oyun_yuklenme = new Guna.UI2.WinForms.Guna2CircleProgressBar();
             this.oyun_giris_button = new Guna.UI2.WinForms.Guna2ImageButton();
             this.hosgeldin_label = new System.Windows.Forms.Label();
+            this.guna2DragControl4 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.yan_panel.SuspendLayout();
             this.ayarlar_panel.SuspendLayout();
             this.giris_kayit_panel.SuspendLayout();
@@ -538,12 +538,6 @@
             this.kullanici_adi_label.Text = "E-posta";
             this.kullanici_adi_label.Click += new System.EventHandler(this.label2_Click);
             // 
-            // guna2DragControl4
-            // 
-            this.guna2DragControl4.DockIndicatorTransparencyValue = 0.6D;
-            this.guna2DragControl4.TargetControl = this.ana_panel;
-            this.guna2DragControl4.UseTransparentDrag = true;
-            // 
             // pankey_logo
             // 
             this.pankey_logo.Anchor = System.Windows.Forms.AnchorStyles.Top;
@@ -650,6 +644,12 @@
             this.hosgeldin_label.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.hosgeldin_label.Visible = false;
             // 
+            // guna2DragControl4
+            // 
+            this.guna2DragControl4.DockIndicatorTransparencyValue = 0.6D;
+            this.guna2DragControl4.TargetControl = this.giris_kayit_panel;
+            this.guna2DragControl4.TransparentWhileDrag = false;
+            // 
             // Form1
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -714,7 +714,7 @@
         private System.Windows.Forms.Label Kullanici_sifre;
         private Guna.UI2.WinForms.Guna2Button Giris_yapma_button;
         private Guna.UI2.WinForms.Guna2Button Kayit_olma_button;
-        private Guna.UI2.WinForms.Guna2DragControl guna2DragControl4;
         private System.Windows.Forms.Label hosgeldin_label;
+        private Guna.UI2.WinForms.Guna2DragControl guna2DragControl4;
     }
 }
