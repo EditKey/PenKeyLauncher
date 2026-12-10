@@ -161,6 +161,10 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="PenKeyLogo.ico" />
+    <None Include="Resources\MainArkaplan.jpg" />
+    <None Include="Resources\Arkaplan.jpg" />
+    <None Include="Resources\xddddddddd.jpg" />
+    <None Include="Resources\3402458baa557f1a25f7752c49f2b728.jpg" />
     <None Include="Resources\PenKeyLogo.png" />
     <None Include="Resources\Mavi Oyna Butonu Piktogramı.png" />
   </ItemGroup>

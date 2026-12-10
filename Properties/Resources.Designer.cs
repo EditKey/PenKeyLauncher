@@ -63,6 +63,36 @@ namespace PenKeyLauncher.Properties {
         /// <summary>
         ///   System.Drawing.Bitmap türünde yerelleştirilmiş bir kaynak arar.
         /// </summary>
+        internal static System.Drawing.Bitmap _3402458baa557f1a25f7752c49f2b728 {
+            get {
+                object obj = ResourceManager.GetObject("3402458baa557f1a25f7752c49f2b728", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   System.Drawing.Bitmap türünde yerelleştirilmiş bir kaynak arar.
+        /// </summary>
+        internal static System.Drawing.Bitmap Arkaplan {
+            get {
+                object obj = ResourceManager.GetObject("Arkaplan", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   System.Drawing.Bitmap türünde yerelleştirilmiş bir kaynak arar.
+        /// </summary>
+        internal static System.Drawing.Bitmap MainArkaplan {
+            get {
+                object obj = ResourceManager.GetObject("MainArkaplan", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   System.Drawing.Bitmap türünde yerelleştirilmiş bir kaynak arar.
+        /// </summary>
         internal static System.Drawing.Bitmap Mavi_Oyna_Butonu_Piktogramı {
             get {
                 object obj = ResourceManager.GetObject("Mavi Oyna Butonu Piktogramı", resourceCulture);
@@ -76,6 +106,16 @@ namespace PenKeyLauncher.Properties {
         internal static System.Drawing.Bitmap PenKeyLogo {
             get {
                 object obj = ResourceManager.GetObject("PenKeyLogo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   System.Drawing.Bitmap türünde yerelleştirilmiş bir kaynak arar.
+        /// </summary>
+        internal static System.Drawing.Bitmap xddddddddd {
+            get {
+                object obj = ResourceManager.GetObject("xddddddddd", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

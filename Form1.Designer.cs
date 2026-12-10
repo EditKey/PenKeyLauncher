@@ -22,13 +22,8 @@
             this.arkaplanopaklikguna = new Guna.UI2.WinForms.Guna2BorderlessForm(this.components);
             this.yan_panel = new Guna.UI2.WinForms.Guna2Panel();
             this.hesap_button = new Guna.UI2.WinForms.Guna2Button();
-            this.pankey_logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.ayarlar_button = new Guna.UI2.WinForms.Guna2Button();
             this.anasayfa_button = new Guna.UI2.WinForms.Guna2Button();
-            this.ana_panel = new Guna.UI2.WinForms.Guna2Panel();
-            this.surum_secici = new Guna.UI2.WinForms.Guna2ComboBox();
-            this.oyun_yuklenme = new Guna.UI2.WinForms.Guna2CircleProgressBar();
-            this.oyun_giris_button = new Guna.UI2.WinForms.Guna2ImageButton();
             this.uyg_kapatbutton = new Guna.UI2.WinForms.Guna2CircleButton();
             this.uyg_kucultbutton = new Guna.UI2.WinForms.Guna2CircleButton();
             this.guna2DragControl1 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
@@ -53,11 +48,17 @@
             this.Kullanici_sifre = new System.Windows.Forms.Label();
             this.Kullanici_textbox = new Guna.UI2.WinForms.Guna2TextBox();
             this.kullanici_adi_label = new System.Windows.Forms.Label();
+            this.pankey_logo = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.ana_panel = new Guna.UI2.WinForms.Guna2Panel();
+            this.surum_secici = new Guna.UI2.WinForms.Guna2ComboBox();
+            this.oyun_yuklenme = new Guna.UI2.WinForms.Guna2CircleProgressBar();
+            this.oyun_giris_button = new Guna.UI2.WinForms.Guna2ImageButton();
+            this.guna2DragControl4 = new Guna.UI2.WinForms.Guna2DragControl(this.components);
             this.yan_panel.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pankey_logo)).BeginInit();
-            this.ana_panel.SuspendLayout();
             this.ayarlar_panel.SuspendLayout();
             this.giris_kayit_panel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pankey_logo)).BeginInit();
+            this.ana_panel.SuspendLayout();
             this.SuspendLayout();
             // 
             // arkaplanopaklikguna
@@ -107,20 +108,6 @@
             this.hesap_button.Text = "Hesap";
             this.hesap_button.Click += new System.EventHandler(this.hesap_button_Click);
             // 
-            // pankey_logo
-            // 
-            this.pankey_logo.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.pankey_logo.FillColor = System.Drawing.Color.Transparent;
-            this.pankey_logo.Image = ((System.Drawing.Image)(resources.GetObject("pankey_logo.Image")));
-            this.pankey_logo.ImageRotate = 0F;
-            this.pankey_logo.Location = new System.Drawing.Point(30, 28);
-            this.pankey_logo.Name = "pankey_logo";
-            this.pankey_logo.Size = new System.Drawing.Size(150, 150);
-            this.pankey_logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pankey_logo.TabIndex = 9;
-            this.pankey_logo.TabStop = false;
-            this.pankey_logo.UseTransparentBackground = true;
-            // 
             // ayarlar_button
             // 
             this.ayarlar_button.Anchor = System.Windows.Forms.AnchorStyles.Top;
@@ -165,88 +152,11 @@
             this.anasayfa_button.UseTransparentBackground = true;
             this.anasayfa_button.Click += new System.EventHandler(this.anasayfa_button_Click);
             // 
-            // ana_panel
-            // 
-            this.ana_panel.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.ana_panel.BackColor = System.Drawing.Color.Transparent;
-            this.ana_panel.Controls.Add(this.surum_secici);
-            this.ana_panel.Controls.Add(this.oyun_yuklenme);
-            this.ana_panel.Controls.Add(this.oyun_giris_button);
-            this.ana_panel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.ana_panel.Location = new System.Drawing.Point(209, 0);
-            this.ana_panel.Name = "ana_panel";
-            this.ana_panel.Size = new System.Drawing.Size(915, 625);
-            this.ana_panel.TabIndex = 1;
-            // 
-            // surum_secici
-            // 
-            this.surum_secici.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.surum_secici.BackColor = System.Drawing.Color.Transparent;
-            this.surum_secici.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(144)))), ((int)(((byte)(202)))), ((int)(((byte)(249)))));
-            this.surum_secici.BorderRadius = 20;
-            this.surum_secici.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.surum_secici.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.surum_secici.DropDownHeight = 234;
-            this.surum_secici.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.surum_secici.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            this.surum_secici.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
-            this.surum_secici.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
-            this.surum_secici.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.surum_secici.ForeColor = System.Drawing.Color.White;
-            this.surum_secici.IntegralHeight = false;
-            this.surum_secici.ItemHeight = 39;
-            this.surum_secici.ItemsAppearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
-            this.surum_secici.ItemsAppearance.ForeColor = System.Drawing.Color.White;
-            this.surum_secici.ItemsAppearance.SelectedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
-            this.surum_secici.ItemsAppearance.SelectedForeColor = System.Drawing.Color.White;
-            this.surum_secici.Location = new System.Drawing.Point(518, 472);
-            this.surum_secici.Name = "surum_secici";
-            this.surum_secici.Size = new System.Drawing.Size(292, 45);
-            this.surum_secici.TabIndex = 0;
-            this.surum_secici.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // oyun_yuklenme
-            // 
-            this.oyun_yuklenme.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.oyun_yuklenme.BackColor = System.Drawing.Color.Transparent;
-            this.oyun_yuklenme.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(144)))), ((int)(((byte)(202)))), ((int)(((byte)(249)))));
-            this.oyun_yuklenme.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
-            this.oyun_yuklenme.ForeColor = System.Drawing.Color.White;
-            this.oyun_yuklenme.Location = new System.Drawing.Point(826, 536);
-            this.oyun_yuklenme.Minimum = 0;
-            this.oyun_yuklenme.Name = "oyun_yuklenme";
-            this.oyun_yuklenme.ProgressColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
-            this.oyun_yuklenme.ProgressColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
-            this.oyun_yuklenme.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
-            this.oyun_yuklenme.Size = new System.Drawing.Size(61, 61);
-            this.oyun_yuklenme.TabIndex = 7;
-            this.oyun_yuklenme.Text = "guna2CircleProgressBar1";
-            this.oyun_yuklenme.ValueChanged += new System.EventHandler(this.oyun_yuklenme_ValueChanged_1);
-            // 
-            // oyun_giris_button
-            // 
-            this.oyun_giris_button.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.oyun_giris_button.BackColor = System.Drawing.Color.Transparent;
-            this.oyun_giris_button.CheckedState.ImageSize = new System.Drawing.Size(313, 99);
-            this.oyun_giris_button.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.oyun_giris_button.HoverState.ImageSize = new System.Drawing.Size(313, 99);
-            this.oyun_giris_button.Image = global::PenKeyLauncher.Properties.Resources.Mavi_Oyna_Butonu_Piktogramı;
-            this.oyun_giris_button.ImageOffset = new System.Drawing.Point(0, 0);
-            this.oyun_giris_button.ImageRotate = 0F;
-            this.oyun_giris_button.ImageSize = new System.Drawing.Size(313, 99);
-            this.oyun_giris_button.Location = new System.Drawing.Point(508, 517);
-            this.oyun_giris_button.Name = "oyun_giris_button";
-            this.oyun_giris_button.PressedState.ImageSize = new System.Drawing.Size(313, 99);
-            this.oyun_giris_button.Size = new System.Drawing.Size(313, 99);
-            this.oyun_giris_button.TabIndex = 6;
-            this.oyun_giris_button.UseTransparentBackground = true;
-            this.oyun_giris_button.Click += new System.EventHandler(this.oyun_giris_button_Click);
-            // 
             // uyg_kapatbutton
             // 
             this.uyg_kapatbutton.Animated = true;
+            this.uyg_kapatbutton.BackColor = System.Drawing.Color.Transparent;
+            this.uyg_kapatbutton.Cursor = System.Windows.Forms.Cursors.Hand;
             this.uyg_kapatbutton.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.uyg_kapatbutton.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.uyg_kapatbutton.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
@@ -265,6 +175,8 @@
             // uyg_kucultbutton
             // 
             this.uyg_kucultbutton.Animated = true;
+            this.uyg_kucultbutton.BackColor = System.Drawing.Color.Transparent;
+            this.uyg_kucultbutton.Cursor = System.Windows.Forms.Cursors.Hand;
             this.uyg_kucultbutton.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
             this.uyg_kucultbutton.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.uyg_kucultbutton.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
@@ -327,7 +239,7 @@
             this.ayarlar_baslik.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.ayarlar_baslik.Location = new System.Drawing.Point(60, 50);
             this.ayarlar_baslik.Name = "ayarlar_baslik";
-            this.ayarlar_baslik.Size = new System.Drawing.Size(127, 41);
+            this.ayarlar_baslik.Size = new System.Drawing.Size(135, 46);
             this.ayarlar_baslik.TabIndex = 0;
             this.ayarlar_baslik.Text = "Ayarlar";
             // 
@@ -339,7 +251,7 @@
             this.ram_etiket.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.ram_etiket.Location = new System.Drawing.Point(60, 140);
             this.ram_etiket.Name = "ram_etiket";
-            this.ram_etiket.Size = new System.Drawing.Size(50, 21);
+            this.ram_etiket.Size = new System.Drawing.Size(54, 25);
             this.ram_etiket.TabIndex = 1;
             this.ram_etiket.Text = "RAM";
             // 
@@ -385,7 +297,7 @@
             this.kullanici_etiket.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.kullanici_etiket.Location = new System.Drawing.Point(60, 240);
             this.kullanici_etiket.Name = "kullanici_etiket";
-            this.kullanici_etiket.Size = new System.Drawing.Size(109, 21);
+            this.kullanici_etiket.Size = new System.Drawing.Size(119, 25);
             this.kullanici_etiket.TabIndex = 2;
             this.kullanici_etiket.Text = "Kullanıcı Adı";
             // 
@@ -417,7 +329,7 @@
             this.surum_etiket.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.surum_etiket.Location = new System.Drawing.Point(60, 340);
             this.surum_etiket.Name = "surum_etiket";
-            this.surum_etiket.Size = new System.Drawing.Size(153, 21);
+            this.surum_etiket.Size = new System.Drawing.Size(159, 25);
             this.surum_etiket.TabIndex = 3;
             this.surum_etiket.Text = "Varsayılan Sürüm";
             // 
@@ -475,6 +387,7 @@
             this.giris_kayit_panel.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.giris_kayit_panel.BackColor = System.Drawing.Color.Transparent;
             this.giris_kayit_panel.Controls.Add(this.oyun_adi_etiket);
             this.giris_kayit_panel.Controls.Add(this.oyun_adi_textbox);
             this.giris_kayit_panel.Controls.Add(this.Kayit_olma_button);
@@ -496,7 +409,7 @@
             this.oyun_adi_etiket.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.oyun_adi_etiket.Location = new System.Drawing.Point(289, 98);
             this.oyun_adi_etiket.Name = "oyun_adi_etiket";
-            this.oyun_adi_etiket.Size = new System.Drawing.Size(175, 21);
+            this.oyun_adi_etiket.Size = new System.Drawing.Size(189, 25);
             this.oyun_adi_etiket.TabIndex = 0;
             this.oyun_adi_etiket.Text = "Oyun içi kullanıcı adı";
             this.oyun_adi_etiket.Visible = false;
@@ -586,7 +499,7 @@
             this.Kullanici_sifre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.Kullanici_sifre.Location = new System.Drawing.Point(289, 282);
             this.Kullanici_sifre.Name = "Kullanici_sifre";
-            this.Kullanici_sifre.Size = new System.Drawing.Size(48, 21);
+            this.Kullanici_sifre.Size = new System.Drawing.Size(51, 25);
             this.Kullanici_sifre.TabIndex = 5;
             this.Kullanici_sifre.Text = "Şifre";
             this.Kullanici_sifre.Click += new System.EventHandler(this.Kullanici_sifre_Click);
@@ -618,10 +531,110 @@
             this.kullanici_adi_label.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
             this.kullanici_adi_label.Location = new System.Drawing.Point(289, 190);
             this.kullanici_adi_label.Name = "kullanici_adi_label";
-            this.kullanici_adi_label.Size = new System.Drawing.Size(74, 21);
+            this.kullanici_adi_label.Size = new System.Drawing.Size(76, 25);
             this.kullanici_adi_label.TabIndex = 3;
             this.kullanici_adi_label.Text = "E-posta";
             this.kullanici_adi_label.Click += new System.EventHandler(this.label2_Click);
+            // 
+            // pankey_logo
+            // 
+            this.pankey_logo.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.pankey_logo.FillColor = System.Drawing.Color.Transparent;
+            this.pankey_logo.Image = ((System.Drawing.Image)(resources.GetObject("pankey_logo.Image")));
+            this.pankey_logo.ImageRotate = 0F;
+            this.pankey_logo.Location = new System.Drawing.Point(30, 28);
+            this.pankey_logo.Name = "pankey_logo";
+            this.pankey_logo.Size = new System.Drawing.Size(150, 150);
+            this.pankey_logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pankey_logo.TabIndex = 9;
+            this.pankey_logo.TabStop = false;
+            this.pankey_logo.UseTransparentBackground = true;
+            // 
+            // ana_panel
+            // 
+            this.ana_panel.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.ana_panel.BackColor = System.Drawing.Color.Transparent;
+            this.ana_panel.BackgroundImage = global::PenKeyLauncher.Properties.Resources.MainArkaplan;
+            this.ana_panel.Controls.Add(this.surum_secici);
+            this.ana_panel.Controls.Add(this.oyun_yuklenme);
+            this.ana_panel.Controls.Add(this.oyun_giris_button);
+            this.ana_panel.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.ana_panel.Location = new System.Drawing.Point(209, 0);
+            this.ana_panel.Name = "ana_panel";
+            this.ana_panel.Size = new System.Drawing.Size(915, 625);
+            this.ana_panel.TabIndex = 1;
+            // 
+            // surum_secici
+            // 
+            this.surum_secici.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.surum_secici.BackColor = System.Drawing.Color.Transparent;
+            this.surum_secici.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(144)))), ((int)(((byte)(202)))), ((int)(((byte)(249)))));
+            this.surum_secici.BorderRadius = 20;
+            this.surum_secici.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.surum_secici.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.surum_secici.DropDownHeight = 234;
+            this.surum_secici.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.surum_secici.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.surum_secici.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
+            this.surum_secici.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
+            this.surum_secici.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.surum_secici.ForeColor = System.Drawing.Color.White;
+            this.surum_secici.IntegralHeight = false;
+            this.surum_secici.ItemHeight = 39;
+            this.surum_secici.ItemsAppearance.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(71)))), ((int)(((byte)(161)))));
+            this.surum_secici.ItemsAppearance.ForeColor = System.Drawing.Color.White;
+            this.surum_secici.ItemsAppearance.SelectedBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
+            this.surum_secici.ItemsAppearance.SelectedForeColor = System.Drawing.Color.White;
+            this.surum_secici.Location = new System.Drawing.Point(518, 472);
+            this.surum_secici.Name = "surum_secici";
+            this.surum_secici.Size = new System.Drawing.Size(292, 45);
+            this.surum_secici.TabIndex = 0;
+            this.surum_secici.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // oyun_yuklenme
+            // 
+            this.oyun_yuklenme.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.oyun_yuklenme.BackColor = System.Drawing.Color.Transparent;
+            this.oyun_yuklenme.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(144)))), ((int)(((byte)(202)))), ((int)(((byte)(249)))));
+            this.oyun_yuklenme.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.oyun_yuklenme.ForeColor = System.Drawing.Color.White;
+            this.oyun_yuklenme.Location = new System.Drawing.Point(826, 536);
+            this.oyun_yuklenme.Minimum = 0;
+            this.oyun_yuklenme.Name = "oyun_yuklenme";
+            this.oyun_yuklenme.ProgressColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
+            this.oyun_yuklenme.ProgressColor2 = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
+            this.oyun_yuklenme.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
+            this.oyun_yuklenme.Size = new System.Drawing.Size(61, 61);
+            this.oyun_yuklenme.TabIndex = 7;
+            this.oyun_yuklenme.Text = "guna2CircleProgressBar1";
+            this.oyun_yuklenme.ValueChanged += new System.EventHandler(this.oyun_yuklenme_ValueChanged_1);
+            // 
+            // oyun_giris_button
+            // 
+            this.oyun_giris_button.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.oyun_giris_button.BackColor = System.Drawing.Color.Transparent;
+            this.oyun_giris_button.CheckedState.ImageSize = new System.Drawing.Size(313, 99);
+            this.oyun_giris_button.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.oyun_giris_button.HoverState.ImageSize = new System.Drawing.Size(313, 99);
+            this.oyun_giris_button.Image = global::PenKeyLauncher.Properties.Resources.Mavi_Oyna_Butonu_Piktogramı;
+            this.oyun_giris_button.ImageOffset = new System.Drawing.Point(0, 0);
+            this.oyun_giris_button.ImageRotate = 0F;
+            this.oyun_giris_button.ImageSize = new System.Drawing.Size(313, 99);
+            this.oyun_giris_button.Location = new System.Drawing.Point(508, 517);
+            this.oyun_giris_button.Name = "oyun_giris_button";
+            this.oyun_giris_button.PressedState.ImageSize = new System.Drawing.Size(313, 99);
+            this.oyun_giris_button.Size = new System.Drawing.Size(313, 99);
+            this.oyun_giris_button.TabIndex = 6;
+            this.oyun_giris_button.UseTransparentBackground = true;
+            this.oyun_giris_button.Click += new System.EventHandler(this.oyun_giris_button_Click);
+            // 
+            // guna2DragControl4
+            // 
+            this.guna2DragControl4.DockIndicatorTransparencyValue = 0.6D;
+            this.guna2DragControl4.TargetControl = this.ana_panel;
+            this.guna2DragControl4.UseTransparentDrag = true;
             // 
             // Form1
             // 
@@ -641,12 +654,12 @@
             this.Text = "PenKey Launcher";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.yan_panel.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pankey_logo)).EndInit();
-            this.ana_panel.ResumeLayout(false);
             this.ayarlar_panel.ResumeLayout(false);
             this.ayarlar_panel.PerformLayout();
             this.giris_kayit_panel.ResumeLayout(false);
             this.giris_kayit_panel.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pankey_logo)).EndInit();
+            this.ana_panel.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -687,5 +700,6 @@
         private System.Windows.Forms.Label Kullanici_sifre;
         private Guna.UI2.WinForms.Guna2Button Giris_yapma_button;
         private Guna.UI2.WinForms.Guna2Button Kayit_olma_button;
+        private Guna.UI2.WinForms.Guna2DragControl guna2DragControl4;
     }
 }
