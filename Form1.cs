@@ -67,7 +67,7 @@ namespace PenKeyLauncher
             }
             catch (Exception)
             {
-                MessageBox.Show("İnternet yok. Lütfen uygulamayı tekrar açın.", "Uyarı", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("İnternet yok. Lütfen internete bağlanın ve uygulamayı tekrar açın.", "Uyarı", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 Application.Exit();
             }
         }
