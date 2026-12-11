@@ -21,7 +21,7 @@ namespace PenKeyLauncher
 {
     public partial class Form1 : Form
     {
-//supabase anahtar kısmı 
+        // supabase için kullandığımız alan
         private const string supabaseAdresi = "https://vcjkftdivrirtoppbcry.supabase.co";
         private const string supabaseAnahtari = "sb_publishable_532fZCVpsW62TOnfHsTAqg_U32AFW_C";
         private readonly HttpClient baglanti = new HttpClient();
